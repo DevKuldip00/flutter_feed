@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Miscellaneous
 # Hide Supabase keys
 lib/config.dart
@@ -45,3 +46,19 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+=======
+gradle-wrapper.jar
+/.gradle
+/captures/
+/gradlew
+/gradlew.bat
+/local.properties
+GeneratedPluginRegistrant.java
+.cxx/
+
+# Remember to never publicly share your keystore.
+# See https://flutter.dev/to/reference-keystore
+key.properties
+**/*.keystore
+**/*.jks
+>>>>>>> b5ab85e034216fcc46583b348dd82864ff1fa3e0
